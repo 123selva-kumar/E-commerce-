@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "Aurora Smart Lamp",
+    "category": "Home",
+    "price": 89,
+    "description": "A sculptural lamp that blends warm ambient lighting with app-based color control for modern interiors.",
+    "rating": 4.8,
+    "stock": 18,
+    "badge": "Best Seller",
+    "image": "assets/images/product-1.svg",
+    "features": ["Voice control", "24-hour schedule", "Touch dimmer"]
+  },
+  {
+    "id": 2,
+    "name": "Drift Wireless Headphones",
+    "category": "Audio",
+    "price": 149,
+    "description": "Immersive sound with adaptive noise cancellation and an ultra-light comfort fit for all-day use.",
+    "rating": 4.9,
+    "stock": 12,
+    "badge": "New",
+    "image": "assets/images/product-2.svg",
+    "features": ["ANC", "30-hour battery", "Fast charging"]
+  },
+  {
+    "id": 3,
+    "name": "Aero Travel Backpack",
+    "category": "Travel",
+    "price": 119,
+    "description": "A weather-resistant carry-on built with smart compartments and a laptop sleeve for efficient travel.",
+    "rating": 4.7,
+    "stock": 14,
+    "badge": "Trending",
+    "image": "assets/images/product-3.svg",
+    "features": ["USB-C port", "Water resistant", "Trolley sleeve"]
+  },
+  {
+    "id": 4,
+    "name": "Solstice Ceramic Set",
+    "category": "Kitchen",
+    "price": 64,
+    "description": "An elevated dinnerware set with a handcrafted glaze and a durable finish for everyday hosting.",
+    "rating": 4.6,
+    "stock": 20,
+    "badge": "Editor’s Pick",
+    "image": "assets/images/product-4.svg",
+    "features": ["Dishwasher safe", "Microwave safe", "Gift-ready box"]
+  },
+  {
+    "id": 5,
+    "name": "Pulse Fitness Watch",
+    "category": "Wearables",
+    "price": 199,
+    "description": "A premium fitness tracker with health insights, GPS, and an elegant all-day display.",
+    "rating": 4.8,
+    "stock": 9,
+    "badge": "Limited",
+    "image": "assets/images/product-5.svg",
+    "features": ["Heart-rate tracking", "GPS", "7-day battery"]
+  },
+  {
+    "id": 6,
+    "name": "Nova Blender",
+    "category": "Kitchen",
+    "price": 79,
+    "description": "A powerful countertop blender featuring a quiet motor and a sleek, minimalist silhouette.",
+    "rating": 4.5,
+    "stock": 16,
+    "badge": "Fresh Drop",
+    "image": "assets/images/product-6.svg",
+    "features": ["Smoothie presets", "Self-cleaning", "500W motor"]
+  },
+  {
+    "id": 7,
+    "name": "Lumen Desk Organizer",
+    "category": "Office",
+    "price": 54,
+    "description": "A refined desk organizer with modular compartments for cables, notes, and daily essentials.",
+    "rating": 4.7,
+    "stock": 11,
+    "badge": "Compact",
+    "image": "assets/images/product-7.svg",
+    "features": ["Cable slots", "Minimal profile", "Desktop friendly"]
+  },
+  {
+    "id": 8,
+    "name": "Summit Camera Bag",
+    "category": "Travel",
+    "price": 97,
+    "description": "A weatherproof camera sling designed for quick access and all-day comfort on the move.",
+    "rating": 4.8,
+    "stock": 10,
+    "badge": "Staff Pick",
+    "image": "assets/images/product-8.svg",
+    "features": ["Padded interior", "Quick access", "Comfort strap"]
+  },
+  {
+    "id": 9,
+    "name": "Crest Yoga Mat",
+    "category": "Fitness",
+    "price": 69,
+    "description": "A cushioned yoga mat that balances grip, support, and a clean, studio-inspired look.",
+    "rating": 4.6,
+    "stock": 13,
+    "badge": "Popular",
+    "image": "assets/images/product-9.svg",
+    "features": ["Non-slip grip", "Shock absorbing", "Easy roll"]
+  }
+]

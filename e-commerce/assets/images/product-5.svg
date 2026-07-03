@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img" aria-label="Pulse Fitness Watch illustration">
+  <rect width="640" height="480" rx="36" fill="#020617"/>
+  <rect x="236" y="120" width="168" height="240" rx="44" fill="#E2E8F0"/>
+  <rect x="258" y="146" width="124" height="188" rx="30" fill="#111827"/>
+  <circle cx="320" cy="240" r="56" fill="#42D392" opacity="0.9"/>
+  <circle cx="320" cy="240" r="28" fill="#F8FAFC"/>
+</svg>

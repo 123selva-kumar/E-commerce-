@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img" aria-label="Solstice Ceramic Set illustration">
+  <rect width="640" height="480" rx="36" fill="#111827"/>
+  <rect x="170" y="140" width="300" height="200" rx="30" fill="#F8FAFC"/>
+  <rect x="212" y="176" width="216" height="124" rx="24" fill="#F59E0B" opacity="0.92"/>
+  <circle cx="224" cy="238" r="22" fill="#FEF3C7"/>
+  <circle cx="416" cy="238" r="22" fill="#FEF3C7"/>
+</svg>

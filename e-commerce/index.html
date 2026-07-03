@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="EliteCart — a modern, modular e-commerce product catalog." />
+    <title>EliteCart</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="site-header">
+        <a class="brand" href="/" data-route="/">
+          <span class="brand-mark">N</span>
+          <span>EliteCart</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/" data-route="/">Home</a>
+          <a href="/about" data-route="/about">About</a>
+          <a href="/cart" data-route="/cart">Cart</a>
+        </nav>
+        <div class="header-actions">
+          <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme">Theme</button>
+          <a class="cart-pill" href="/cart" data-route="/cart" aria-label="View cart">
+            <span>Cart</span>
+            <span id="cart-count" class="cart-pill-count">0</span>
+          </a>
+        </div>
+      </header>
+
+      <main id="app" class="page-content" aria-live="polite"></main>
+
+      <footer class="site-footer">
+        <p>Crafted for a premium shopping experience.</p>
+      </footer>
+    </div>
+
+    <script type="module" src="assets/js/main.js"></script>
+  </body>
+</html>

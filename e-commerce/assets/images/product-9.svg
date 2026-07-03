@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img" aria-label="Crest Yoga Mat illustration">
+  <rect width="640" height="480" rx="36" fill="#f8fafc"/>
+  <rect x="184" y="132" width="272" height="216" rx="34" fill="#ffffff" stroke="#cbd5e1" stroke-width="8"/>
+  <rect x="228" y="170" width="184" height="140" rx="28" fill="#38bdf8" opacity="0.8"/>
+  <ellipse cx="320" cy="240" rx="92" ry="56" fill="#f8fafc"/>
+</svg>
